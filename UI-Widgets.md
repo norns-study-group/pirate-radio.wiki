@@ -1,10 +1,12 @@
 # Widgets we need for the pirate radio
 ## Non-visual
 * Container 
-* Controls (encoders and keys)
+* Controller (keeps track of state)
+* Interface (encoders and keys)
 * Group
 * Layout (positioner)
 * Skin (ui configurator)
+
 
 ## Visual
 ### Abstract
@@ -12,10 +14,11 @@
 * Button
 * ButtonToggle
 * ButtonWindowing
+* Page (views)
+* Slider
 * Text
 * TextPopup
 * TextEntry
-* Slider
 * Window
 
 ### Specific
