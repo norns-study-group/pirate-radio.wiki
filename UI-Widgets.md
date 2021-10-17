@@ -13,7 +13,6 @@
 
 
 ## Visual
-### Abstract
 * **AbstractComponent**
   * **Constructor**
     * AbstractComponent:new(args)
@@ -45,6 +44,7 @@
 
 * **BackgroundImage**
 * **Button**
+* **ButtonMute**
 * **ButtonToggle**
 * **ButtonWindowing**
 * **Dial**
@@ -84,16 +84,12 @@
     * (**Status**) documentation in progress
     * the width and height of the visual elements need to be set differently in the init function depending on the orientation
 * **Text**
-* **TextPopup**
 * **TextEntry**
+* **TextSongTicker**
+* **TextPopup**
+* **TextTimer**
 * **Window**
 
-### Specific
-* **ButtonMute**
-* **TextSongTicker**
-* **TextTimer**
-* **SliderStation**
-* ...
 
 ## Reference
 * [Winamp skinning tutorial](http://frisbeemonkey.com/winamp3/tutorial/beginner/index.php)
