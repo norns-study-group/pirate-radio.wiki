@@ -70,7 +70,7 @@
     * orientation: **string** sets the slider orientation to vertical (_v_) or horizontal (_h_) (default: _v_)
     * min: **number** (default: _0_)
     * max: **number** (default: _100_)
-    * tick_labels: **table** (default: _{0,25,50,75,100}_)
+    * tick_labels: **table** (default: _{20,40,60,80}_)
     * warp: **string** (_exp_, _db_, _lin_) a shaping option for incoming data (default: _lin_)
   * **Functions**
     * Slider:redraw()
@@ -79,7 +79,7 @@
     * Slider:get_slider_location()
       * Return:
         * (**number**) location_of_pointer
-  * **Child Classes**
+  * **Included Classes**
     * **Pointer**
   * **Implementation Status/Notes**
     * (**Status**) documentation in progress
