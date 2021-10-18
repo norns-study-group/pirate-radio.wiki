@@ -75,10 +75,10 @@
   * **Functions**
     * Slider:redraw()
   * **Properties**
+  * **Functions**
     * Slider:get_slider_location()
       * Return:
         * (**number**) location_of_pointer
-  * **Functions**
   * **Child Classes**
     * **Pointer**
   * **Implementation Status/Notes**
