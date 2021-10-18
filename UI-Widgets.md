@@ -24,7 +24,7 @@
     * x: **number** (default: __)
     * y: **number** (default: __)
   * **Functions**
-    * AbstractComponent:redraw()
+    * AbstractComponent.redraw()
     * AbstractComponent:get_selected()
       * Return:
         * (**boolean**) _selected_ 
