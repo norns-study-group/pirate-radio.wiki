@@ -19,10 +19,11 @@
   * **Parameters**
     * width: **number** (default: __)
     * height: **number** (default: __)
-    * selected_level: **number** (default: __) 
-    * unselected_level: **number** (default: __) 
     * x: **number** (default: __)
     * y: **number** (default: __)
+    * selected: __boolean__ (default: false)
+    * selected_level: **number** (default: __) 
+    * unselected_level: **number** (default: __) 
   * **Functions**
     * AbstractComponent.redraw()
     * AbstractComponent:get_selected()
