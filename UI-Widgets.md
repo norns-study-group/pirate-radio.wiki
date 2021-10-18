@@ -32,11 +32,11 @@
     * AbstractComponent:get_x()
       * Return:
         * (**number**) _x_ location
-    * AbstractComponent:set_x()
+    * AbstractComponent:set_x(__number__ x_loc)
     * AbstractComponent:get_y()
       * Return:
         * (**number**) _y_ location
-    * AbstractComponent:set_y()    
+    * AbstractComponent:set_y(__number__ y_loc)    
   * **Propertiess**
     * selected: **boolean** (default: __false__)
   * **Implementation Status/Notes**
