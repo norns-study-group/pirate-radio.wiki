@@ -25,7 +25,7 @@
     * selected_level: **number** (default: __) 
     * unselected_level: **number** (default: __) 
   * **Functions**
-    * AbstractComponent.redraw()
+    * AbstractComponent:redraw()
     * AbstractComponent:get_selected()
       * Return:
         * (**boolean**) _selected_ 
@@ -59,7 +59,7 @@
     * orientation: **string** sets the pointer's orientation to vertical (_v_) or horizontal (_h_) (default: _v_)
     * size: **number** the width or height of the pointer, depending on the _orientation_
   * **Functions**
-    * Pointer.redraw()
+    * Pointer:redraw()
  * **Implementation Status/Notes**
     * (**Status**) documentation in progress
 * **Slider**
@@ -73,7 +73,7 @@
     * tick_labels: **table** (default: _{}_)
     * warp: **string** (_exp_, _db_, _lin_) a shaping option for incoming data (default: _lin_)
   * **Functions**
-    * Slider.redraw()
+    * Slider:redraw()
   * **Properties**
     * Slider:get_slider_location()
       * Return:
