@@ -70,7 +70,7 @@
     * orientation: **string** sets the slider orientation to vertical (_v_) or horizontal (_h_) (default: _v_)
     * min: **number** (default: _0_)
     * max: **number** (default: _100_)
-    * tick_labels: **table** (default: _{}_)
+    * tick_labels: **table** (default: _{0,25,50,75,100}_)
     * warp: **string** (_exp_, _db_, _lin_) a shaping option for incoming data (default: _lin_)
   * **Functions**
     * Slider:redraw()
